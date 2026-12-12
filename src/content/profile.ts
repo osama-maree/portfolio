@@ -220,6 +220,7 @@ export type Job = {
 export const experience: Job[] = [
   {
     role: "Software Engineer",
+    company: "Foothill Technology Solutions, LLC",
     dates: "Jun 2024 – Present",
     current: true,
     summary:
@@ -248,6 +249,7 @@ export const experience: Job[] = [
   },
   {
     role: "Frontend Intern",
+    company: "Foothill Technology Solutions, LLC",
     dates: "Jul 2023 – Jan 2024",
     summary:
       "Trained in React, TypeScript and Git through project work, and built a travel and accommodation booking platform with user and admin flows as my final project.",
