@@ -12,6 +12,8 @@ export const person = {
   location: "Salfeet, Palestine",
   email: "osamamarei2001@gmail.com",
   cv: "/Osama-Maree-CV.pdf",
+  // The site's own address. Link previews (LinkedIn, Slack, X) need it to find the preview image.
+  site: "https://osama-maree.vercel.app",
   // Shows the "Open to new roles" tag on the hero photo. Set to false to hide it.
   openToWork: true,
 };

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { JetBrains_Mono, Schibsted_Grotesk } from "next/font/google";
+import { person } from "@/content/profile";
 import "./globals.css";
 
 const schibsted = Schibsted_Grotesk({
@@ -16,10 +17,13 @@ const title = "Osama Maree | Software Engineer";
 const description =
   "Software engineer building full-stack web apps with React, TypeScript, Node and Python, MCP servers for AI agents, and the automated tests behind them.";
 
+// The preview image itself comes from opengraph-image.tsx.
 export const metadata: Metadata = {
+  metadataBase: new URL(person.site),
   title,
   description,
   openGraph: { title, description, type: "website" },
+  twitter: { card: "summary_large_image", title, description },
 };
 
 // Runs before the first paint: applies a saved theme, and sets up the scroll reveals. Reveals start hidden only when
