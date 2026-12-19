@@ -223,10 +223,9 @@ export const experience: Job[] = [
   {
     role: "Software Engineer",
     company: "Foothill Technology Solutions, LLC",
-    dates: "Jun 2024 – Present",
-    current: true,
+    dates: "Jun 2024 – Dec 2026",
     summary:
-      "I build MCP integrations that connect AI models to tools, APIs and data, and an AI workflow that turns Jira tickets into implementation plans. I also build React and TypeScript features, and write the Cypress E2E and REST API tests that run in our CI.",
+      "I built MCP integrations that connect AI models to tools, APIs and data, and an AI workflow that turns Jira tickets into implementation plans. I also built React and TypeScript features, and wrote the Cypress E2E and REST API tests that ran in our CI.",
     tags: [
       "MCP",
       "Agentic workflows",
